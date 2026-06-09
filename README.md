@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🏆 Bolão da Copa
 
 App mobile-first para gerenciar bolões da Copa do Mundo.
@@ -83,3 +84,6 @@ A API NÃO fornece estes; crie no Firestore:
 
 ## Segurança
 As regras impedem que o usuário grave a própria pontuação, force entrada em grupo cheio, ou palpite após o bloqueio. Toda escrita de pontos/resultados ocorre via Admin SDK nas Functions.
+=======
+# bolao-copa
+>>>>>>> 4956fa120d68f1cde6342052c3171e2c854edb11
